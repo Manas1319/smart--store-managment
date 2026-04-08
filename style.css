@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+:root{
+    /* Background-color */
+    --bg-offwhite:#F8F9FA;
+    --bg-marron:#7B2C2C;
+    --bg-button:#5f2121;
+    --bg--footer:#212529;
+
+    /* text-color */
+    --primary-font:"Poppins", sans-serif;
+    --text-dark:#212529; 
+    --nav-brand:#ffffff !important;
+    --text-linkhover:#611f17;
+    --text-grey:#aaa;
+    --text-dark-grey:#777;
+}
+body{
+    font-family:var(--primary-font);
+    font-size:1rem;
+    font-weight:400;
+    line-height: 1.75rem;
+    background: var(--bg-offwhite);
+    color: var(--text-dark);
+    overflow-x:hidden;
+}
+
+a,
+a:hover{
+    text-decoration:none;
+}
+p{
+    margin:0;
+}
+
+/* Navigation CSS */
+#header.fixed-top{
+    box-shadow: 0 0.125rem 0.675rem rgb(0 0 0 / 5%);
+}
+#header.navbar-nav.nav-item.nav-link{
+    color:var(--text-dark);
+    padding: 0.5rem 1rem;
+    text-align:center;
+}
+#header .navbar-nav .nav-item .nav-link:hover,
+#header .navbar-nav .nav-item .nav-link:active{
+    color:var(--text-linkhover);
+
+}
+
+/* HOME CSS */
+.home .home-banner-1,
+.home .home-banner-2{
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 90% center;
+    min-height: 650px;
+    position: relative;
+}
+.home .home-banner-1{
+    background-image: url('images/Banner1.png');
+}
+.home .home-banner-2{
+    background-image: url('images/Banner2.png');
+}
+.home .carousel-indicators [data-bs-target] {
+    background-color: var(--bg-button);
+    width: 2.5rem;
+    height: 0.313rem;
+}
+/* features */
+.features{
+    padding-top: 8.75rem;
+    padding-bottom: 8rem;
+}
+.card-body{
+    padding: 2.5rem;
+    transition: transform 0.3s ease;
+
+}
+.card-body:hover{
+    transform: scale(1.05);
+}
+
+/* footer */
+.footer{
+   /* position: fixed; */
+   left: 0;
+   bottom: 0;
+   width: 100%;
+   background-color:#903636;
+   color: white;
+   text-align: center;
+}
+.h1{
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 3rem;
+    color:var(--text-linkhover);
+}
+.h2{
+    font-size: 2.25rem;
+    font-weight: 700;
+    text-transform: capitalize;
+    font-family: var(--primary-font);
+    color:var(--text-dark);
+}
+.h4{
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    color:var(--text-dark);
+    font-family: var(--primary-font);
+    text-transform: capitalize;
+}
+.about-section .card,
+.about-section .card img{
+    border-radius: 0.625rem;
+}
+.about-section .text-sec{
+    padding-left: 2rem;
+}
+.container2{
+    padding: 4rem;
+}
+.contact{
+    padding: 4rem 0;
+}
+.contact .info li p a{
+    font-size: 1 rem;
+    display: inline-block;
+    margin: 0.75 rem 0;
+    color: var(--text-dark);
+}
+.contact .form-group{
+    margin-bottom: 1.5 rem;
+}
+.contact .form-group{
+    height: 3.75rem;
+    padding: 0.375rem;
+    border: none;
+    font-size: 1rem;
+    box-shadow: 0 01875rem 1.25rem 0 rgb(0 0 0 /12%); 
+}
+.contact .textarea{
+    border-radius: 0.25rem; 
+    border:none;
+    font-size: 1rem;
+    margin-top: 0.3125rem; 
+} 
+.contact .textarea:focus{
+    outline: none;
+    border: none;
+} 
+.card-title {
+    font-weight: bold;
+}
+.btn-brown{
+    background-color:var(--bg-button);
+    color: #F8F9FA;
+}
+.btn-brown:hover{
+     background-color:var(--bg-marron);
+}
+.bouquet{
+    padding-top: 2rem;
+}
+.anniversary{
+    padding-top: 2rem;
+}
+
+
+.products-section {
+    background-color: #f8f9fa;
+}
+
+.product-category h4 {
+    font-weight: 600;
+    color: #2c2c2c;
+}
+
+.sample-img {
+    /* height: 180px;
+    width: 100%;
+    object-fit: cover; */
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.sample-img:hover {
+    transform: scale(1.05);
+}
+
+.sample-note {
+    font-size: 0.85rem;
+    color: #6c757d;
+}
